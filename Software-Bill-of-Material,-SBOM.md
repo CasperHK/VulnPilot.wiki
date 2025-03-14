@@ -1,0 +1,1 @@
+The following list out the components and depandances used for the software bill.
